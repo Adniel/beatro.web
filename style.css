@@ -162,6 +162,10 @@ nav {
     box-shadow: 0 4px 6px rgba(0,0,0,0.07);
     transition: all 0.3s ease;
     border: 2px solid transparent;
+    text-decoration: none;
+    color: inherit;
+    display: block;
+    cursor: pointer;
 }
 
 .service-card:hover {
@@ -265,6 +269,216 @@ footer {
     text-align: center;
 }
 
+/* Service Detail Pages */
+.service-detail-hero {
+    background: var(--light-gray);
+    padding: 3rem 0 2rem;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.back-link {
+    display: inline-block;
+    color: var(--magenta);
+    text-decoration: none;
+    margin-bottom: 1rem;
+    font-weight: 600;
+    transition: color 0.2s ease;
+}
+
+.back-link:hover {
+    color: var(--violet);
+}
+
+.service-detail-hero h1 {
+    font-size: 3rem;
+    font-weight: 800;
+    margin-bottom: 1rem;
+    color: var(--primary);
+}
+
+.service-detail-hero .lead {
+    font-size: 1.3rem;
+    color: var(--text-light);
+    max-width: 700px;
+}
+
+.service-detail-content {
+    padding: 4rem 0;
+}
+
+.content-grid {
+    display: grid;
+    grid-template-columns: 1fr 350px;
+    gap: 3rem;
+    align-items: start;
+}
+
+.main-content h2 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    color: var(--primary);
+}
+
+.main-content h3 {
+    font-size: 1.5rem;
+    margin: 2rem 0 1rem;
+    color: var(--primary);
+}
+
+.main-content h4 {
+    font-size: 1.2rem;
+    margin: 1.5rem 0 0.75rem;
+    color: var(--primary);
+}
+
+.main-content p {
+    line-height: 1.8;
+    margin-bottom: 1rem;
+    color: var(--text);
+}
+
+.main-content ul {
+    list-style: none;
+    padding: 0;
+    margin: 1rem 0 2rem;
+}
+
+.main-content ul li {
+    padding: 0.75rem 0;
+    border-bottom: 1px solid #f0f0f0;
+    line-height: 1.6;
+}
+
+.main-content ul li:last-child {
+    border-bottom: none;
+}
+
+.process-steps {
+    margin: 2rem 0;
+}
+
+.step {
+    display: flex;
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+    align-items: start;
+}
+
+.step-number {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    background: linear-gradient(135deg, var(--magenta) 0%, var(--violet) 100%);
+    color: white;
+    border-radius: 50%;
+    font-weight: 700;
+    font-size: 1.3rem;
+    flex-shrink: 0;
+}
+
+.step-content h4 {
+    margin-top: 0;
+    margin-bottom: 0.5rem;
+}
+
+.step-content p {
+    margin: 0;
+    color: var(--text-light);
+}
+
+.highlight-box {
+    background: var(--light-gray);
+    padding: 1.5rem;
+    border-left: 4px solid var(--magenta);
+    margin: 2rem 0;
+    border-radius: 4px;
+}
+
+.highlight-box h4 {
+    margin-top: 0;
+    margin-bottom: 0.75rem;
+    color: var(--primary);
+}
+
+.highlight-box p {
+    margin: 0;
+}
+
+/* Sidebar */
+.sidebar {
+    position: sticky;
+    top: 100px;
+}
+
+.cta-box, .info-box {
+    background: white;
+    border: 2px solid var(--light-gray);
+    border-radius: 12px;
+    padding: 2rem;
+    margin-bottom: 2rem;
+}
+
+.cta-box h3, .info-box h4 {
+    margin-top: 0;
+    margin-bottom: 1rem;
+    color: var(--primary);
+}
+
+.cta-box p {
+    color: var(--text-light);
+    margin-bottom: 1.5rem;
+}
+
+.cta-button-full {
+    display: block;
+    text-align: center;
+    background: linear-gradient(135deg, var(--magenta) 0%, var(--violet) 100%);
+    color: white;
+    padding: 1rem 1.5rem;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.cta-button-full:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 16px rgba(255, 45, 149, 0.3);
+}
+
+.info-box details {
+    margin-bottom: 1rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.info-box details:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+.info-box summary {
+    cursor: pointer;
+    font-weight: 600;
+    color: var(--primary);
+    padding: 0.5rem 0;
+    user-select: none;
+}
+
+.info-box summary:hover {
+    color: var(--magenta);
+}
+
+.info-box details p {
+    margin: 0.75rem 0 0 0;
+    color: var(--text-light);
+    line-height: 1.6;
+    font-size: 0.95rem;
+}
+
 /* Responsive */
 @media (max-width: 768px) {
     .hero h1 {
@@ -293,5 +507,33 @@ footer {
     
     .logo-text {
         font-size: 1.4rem;
+    }
+    
+    /* Service detail responsive */
+    .service-detail-hero h1 {
+        font-size: 2rem;
+    }
+    
+    .service-detail-hero .lead {
+        font-size: 1.1rem;
+    }
+    
+    .content-grid {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+    
+    .sidebar {
+        position: static;
+    }
+    
+    .step {
+        gap: 1rem;
+    }
+    
+    .step-number {
+        width: 40px;
+        height: 40px;
+        font-size: 1.1rem;
     }
 }
